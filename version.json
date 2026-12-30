@@ -1,4 +1,4 @@
 {
-  "version": "v11.0.5",
-  "note": "Personel aktarımı ve izin hesapları daha güvenli."
+  "version": "v11.1.0",
+  "note": "İzin girişinde önizleme var; program daha kararlı çalışır."
 }
